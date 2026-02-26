@@ -1,0 +1,17 @@
+project: feast_demo_oracle_ibis
+provider: local
+registry: data/registry_oracle_ibis.db
+
+offline_store:
+  type: oracle
+  user: feast
+  password: feast
+  host: localhost
+  port: 1521
+  service_name: FREEPDB1
+
+online_store:
+  type: sqlite
+  path: data/online_store_oracle_ibis.db
+
+entity_key_serialization_version: 3

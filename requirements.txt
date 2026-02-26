@@ -1,0 +1,7 @@
+feast[oracle]
+sqlalchemy
+oracledb
+numpy
+pandas
+pyarrow
+

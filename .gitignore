@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.eggs/
+dist/
+build/
+*.db
+feature_repo/data/
+.feastignore
+venv/
+.venv/
+
